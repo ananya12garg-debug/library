@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --cream:#FFF8EE;
+  --paper:#FFFFFF;
+  --beige:#F0E6D2;
+  --sage:#5B6B54;
+  --sage-deep:#5B6B54;
+  --sage-soft:#EAF0E6;
+  --taupe:#4A3F33;
+  --ink:#2B2118;
+  --muted:#7A6A55;
+  --gold:#C49A4A;
+  --rose:#9A5B4B;
+  --line:#EDE0C8;
+  --surface:#FFF8EE;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFF8EE;color:#2B2118;font-family:'Nunito',system-ui,sans-serif}
+.font-hand{font-family:'Caveat',cursive}
+button{font-family:inherit}
+input,textarea,select{font-family:inherit}
+::selection{background:#E7D8B8}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes envelopeOpen{0%{transform:rotateX(0)}100%{transform:rotateX(180deg)}}
+@keyframes popIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes sealSpin{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.animate-pop{animation:popIn .35s ease both}
+.floaty{animation:floaty 4s ease-in-out infinite}
+.envelope-flap{transform-origin:top center;transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+.envelope-open .envelope-flap{transform:rotateX(180deg)}
+.letter-paper{transition:transform .65s ease .15s, opacity .4s}
+.envelope-open .letter-paper{transform:translateY(-28px)}
